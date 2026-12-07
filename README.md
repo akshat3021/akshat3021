@@ -11,9 +11,11 @@
 
 ## About me
 
-I'm a Computer Science Engineering student at Graphic Era Hill University. I enjoy building web applications and figuring out how things work behind the interface, especially APIs, databases, scheduling and algorithms.
+I'm a software developer and Computer Science undergraduate who enjoys building things from the ground up.
 
-I'm currently working on my backend development skills and DSA in C++, and looking for software development internships.
+My work spans full-stack development, backend systems, database architecture, concurrency, and algorithmic problem-solving. I'm particularly interested in understanding how software works beyond the interface — how it handles requests, manages data, and scales.
+
+I learn by building, experimenting, breaking things, and making them better.
 
 ## Featured projects
 
