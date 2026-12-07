@@ -3,10 +3,20 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3000&amp;pause=1200&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Full-stack+web+development;APIs%2C+databases+%26+backend+systems;Data+structures+%26+algorithms+in+C%2B%2B" alt="Full-stack web development, backend systems and algorithms" />
   <br/>
-  <a href="https://akshat3021.github.io/"><img src="https://img.shields.io/badge/Portfolio-142337?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=93C5FD" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/akshat-aswal-3021m"><img src="https://img.shields.io/badge/LinkedIn-142337?style=for-the-badge&amp;logo=linkedin&amp;logoColor=93C5FD" alt="LinkedIn" /></a>
-  <a href="mailto:akshataswal84@gmail.com"><img src="https://img.shields.io/badge/Email-142337?style=for-the-badge&amp;logo=gmail&amp;logoColor=93C5FD" alt="Email" /></a>
-  <a href="https://github.com/akshat3021?tab=repositories"><img src="https://img.shields.io/badge/Repositories-142337?style=for-the-badge&amp;logo=github&amp;logoColor=93C5FD" alt="Repositories" /></a>
+  <p align="center">
+  <a href="https://akshat3021.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/akshat-aswal-3021m">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:akshataswal84@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/akshat3021?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+  </a>
+</p>
 </div>
 
 ## About me
